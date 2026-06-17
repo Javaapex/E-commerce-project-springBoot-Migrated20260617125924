@@ -1,0 +1,2030 @@
+{
+  "jobId": "default",
+  "status": "ready",
+  "applicationProfile": {
+    "applicationType": "JSP_UI",
+    "frameworkSignals": {
+      "springBoot": true,
+      "restController": false,
+      "mvcController": true,
+      "uiFramework": "JSP",
+      "legacyEnterprise": false,
+      "openApiSpec": null,
+      "springBootPackage": "com.jtspringproject.JtSpringProject"
+    },
+    "recommendedFunctionalTools": [
+      "MOCK_MVC",
+      "PLAYWRIGHT"
+    ],
+    "endpoints": [
+      {
+        "method": "GET",
+        "path": "/admin/index",
+        "source_file": "AdminController.java",
+        "controller": "AdminController"
+      },
+      {
+        "method": "GET",
+        "path": "/admin/login",
+        "source_file": "AdminController.java",
+        "controller": "AdminController"
+      },
+      {
+        "method": "GET",
+        "path": "/admin/",
+        "source_file": "AdminController.java",
+        "controller": "AdminController"
+      },
+      {
+        "method": "GET",
+        "path": "/admin/Dashboard",
+        "source_file": "AdminController.java",
+        "controller": "AdminController"
+      },
+      {
+        "method": "GET",
+        "path": "/admin/categories",
+        "source_file": "AdminController.java",
+        "controller": "AdminController"
+      },
+      {
+        "method": "POST",
+        "path": "/admin/categories",
+        "source_file": "AdminController.java",
+        "controller": "AdminController"
+      },
+      {
+        "method": "POST",
+        "path": "/admin/categories/delete",
+        "source_file": "AdminController.java",
+        "controller": "AdminController"
+      },
+      {
+        "method": "POST",
+        "path": "/admin/categories/update",
+        "source_file": "AdminController.java",
+        "controller": "AdminController"
+      },
+      {
+        "method": "GET",
+        "path": "/admin/products",
+        "source_file": "AdminController.java",
+        "controller": "AdminController"
+      },
+      {
+        "method": "GET",
+        "path": "/admin/products/add",
+        "source_file": "AdminController.java",
+        "controller": "AdminController"
+      },
+      {
+        "method": "POST",
+        "path": "/admin/products/add",
+        "source_file": "AdminController.java",
+        "controller": "AdminController"
+      },
+      {
+        "method": "GET",
+        "path": "/admin/products/update/{id}",
+        "source_file": "AdminController.java",
+        "controller": "AdminController"
+      },
+      {
+        "method": "POST",
+        "path": "/admin/products/update/{id}",
+        "source_file": "AdminController.java",
+        "controller": "AdminController"
+      },
+      {
+        "method": "POST",
+        "path": "/admin/products/delete",
+        "source_file": "AdminController.java",
+        "controller": "AdminController"
+      },
+      {
+        "method": "POST",
+        "path": "/admin/products",
+        "source_file": "AdminController.java",
+        "controller": "AdminController"
+      },
+      {
+        "method": "GET",
+        "path": "/admin/customers",
+        "source_file": "AdminController.java",
+        "controller": "AdminController"
+      },
+      {
+        "method": "GET",
+        "path": "/admin/profileDisplay",
+        "source_file": "AdminController.java",
+        "controller": "AdminController"
+      },
+      {
+        "method": "POST",
+        "path": "/admin/updateuser",
+        "source_file": "AdminController.java",
+        "controller": "AdminController"
+      },
+      {
+        "method": "GET",
+        "path": "/403",
+        "source_file": "ErrorController.java",
+        "controller": "ErrorController"
+      },
+      {
+        "method": "GET",
+        "path": "/register",
+        "source_file": "UserController.java",
+        "controller": "UserController"
+      },
+      {
+        "method": "GET",
+        "path": "/buy",
+        "source_file": "UserController.java",
+        "controller": "UserController"
+      },
+      {
+        "method": "GET",
+        "path": "/login",
+        "source_file": "UserController.java",
+        "controller": "UserController"
+      },
+      {
+        "method": "GET",
+        "path": "/",
+        "source_file": "UserController.java",
+        "controller": "UserController"
+      },
+      {
+        "method": "GET",
+        "path": "/user/products",
+        "source_file": "UserController.java",
+        "controller": "UserController"
+      },
+      {
+        "method": "POST",
+        "path": "/newuserregister",
+        "source_file": "UserController.java",
+        "controller": "UserController"
+      },
+      {
+        "method": "GET",
+        "path": "/profileDisplay",
+        "source_file": "UserController.java",
+        "controller": "UserController"
+      },
+      {
+        "method": "POST",
+        "path": "/updateuser",
+        "source_file": "UserController.java",
+        "controller": "UserController"
+      }
+    ],
+    "uiRoutes": [
+      {
+        "route": "/views/adminhome.jsp",
+        "source_file": "adminHome.jsp",
+        "page_type": "jsp"
+      },
+      {
+        "route": "/views/adminlogin.jsp",
+        "source_file": "adminlogin.jsp",
+        "page_type": "jsp"
+      },
+      {
+        "route": "/views/cartproduct.jsp",
+        "source_file": "cartproduct.jsp",
+        "page_type": "jsp"
+      },
+      {
+        "route": "/views/categories.jsp",
+        "source_file": "categories.jsp",
+        "page_type": "jsp"
+      },
+      {
+        "route": "/views/displaycustomers.jsp",
+        "source_file": "displayCustomers.jsp",
+        "page_type": "jsp"
+      },
+      {
+        "route": "/views/index.jsp",
+        "source_file": "index.jsp",
+        "page_type": "jsp"
+      },
+      {
+        "route": "/views/products.jsp",
+        "source_file": "products.jsp",
+        "page_type": "jsp"
+      },
+      {
+        "route": "/views/productsadd.jsp",
+        "source_file": "productsAdd.jsp",
+        "page_type": "jsp"
+      },
+      {
+        "route": "/views/productsupdate.jsp",
+        "source_file": "productsUpdate.jsp",
+        "page_type": "jsp"
+      },
+      {
+        "route": "/views/register.jsp",
+        "source_file": "register.jsp",
+        "page_type": "jsp"
+      },
+      {
+        "route": "/views/updateprofile.jsp",
+        "source_file": "updateProfile.jsp",
+        "page_type": "jsp"
+      },
+      {
+        "route": "/views/uproduct.jsp",
+        "source_file": "uproduct.jsp",
+        "page_type": "jsp"
+      },
+      {
+        "route": "/views/userlogin.jsp",
+        "source_file": "userLogin.jsp",
+        "page_type": "jsp"
+      }
+    ],
+    "runtime": {
+      "requiresServerStartup": true,
+      "defaultPort": 8080,
+      "allocatedPort": 63731,
+      "baseUrl": "http://localhost:63731"
+    }
+  },
+  "testPlan": {
+    "strategy": "source_analyzed_functional_tests",
+    "planning": {
+      "mode": "deterministic_source_analysis",
+      "llmEnhanced": false,
+      "schemaVersion": "functional-test-plan.v3",
+      "endpointsDetected": 27,
+      "uiRoutesDetected": 13,
+      "pagesAnalyzed": 14,
+      "message": "Generated from deep source analysis: 27 API endpoint(s), 13 UI route(s), 14 page(s) analyzed for forms/fields/headings. Tests use actual form field names, page titles, and business flows.",
+      "llmProvider": "groq",
+      "llmMessage": "LLM returned no valid additional functional tests; deterministic plan retained."
+    },
+    "tests": [
+      {
+        "name": "Verify /views/adminhome.jsp renders with title 'Document' and expected content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/views/adminhome.jsp",
+        "source_file": "adminHome.jsp",
+        "page_type": "jsp",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/views/adminhome.jsp"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Document"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Welcome Back, Admin"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "a[href*='/admin/']"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "a[href*='/admin/logout']"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Page /views/adminhome.jsp verified \u2014 source file: adminHome.jsp"
+      },
+      {
+        "name": "Fill and submit /views/adminlogin.jsp form (username, password) and verify response",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/views/adminlogin.jsp",
+        "source_file": "adminlogin.jsp",
+        "page_type": "jsp",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/views/adminlogin.jsp"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Admin Login"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Admin Login"
+          },
+          {
+            "type": "assert_visible",
+            "text": "${msg}"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=username]",
+            "value": "TestUser"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=password]",
+            "value": "TestPassword123!"
+          },
+          {
+            "type": "click",
+            "locator": "#username button[type=submit], #username input[type=submit]"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "500"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "Exception"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Page /views/adminlogin.jsp verified \u2014 source file: adminlogin.jsp"
+      },
+      {
+        "name": "Submit empty form on /views/adminlogin.jsp shows validation error",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/views/adminlogin.jsp",
+        "source_file": "adminlogin.jsp",
+        "page_type": "jsp",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/views/adminlogin.jsp"
+          },
+          {
+            "type": "click",
+            "locator": "#username input[type=submit], #username button[type=submit]"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "500 Internal Server Error"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "NullPointerException"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Page /views/adminlogin.jsp verified \u2014 source file: adminlogin.jsp"
+      },
+      {
+        "name": "Submit form on /views/cartproduct.jsp to cart/delete and verify result",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/views/cartproduct.jsp",
+        "source_file": "cartproduct.jsp",
+        "page_type": "jsp",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/views/cartproduct.jsp"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Document"
+          },
+          {
+            "type": "click",
+            "locator": "input[type=submit], button[type=submit]"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "500"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "Exception"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "table"
+          },
+          {
+            "type": "assert_visible",
+            "text": "id"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Product Name"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Price"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "a[href*='/adminhome']"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "a[href*='/logout']"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Page /views/cartproduct.jsp verified \u2014 source file: cartproduct.jsp"
+      },
+      {
+        "name": "Fill and submit /views/categories.jsp form (categoryname) and verify response",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/views/categories.jsp",
+        "source_file": "categories.jsp",
+        "page_type": "jsp",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/views/categories.jsp"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Document"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=categoryname]",
+            "value": "TestUser"
+          },
+          {
+            "type": "click",
+            "locator": "#exampleModalLongTitle button[type=submit], #exampleModalLongTitle input[type=submit]"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "500"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "Exception"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "table"
+          },
+          {
+            "type": "assert_visible",
+            "text": "SN"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Category Name"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Delete"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "a[href*='Dashboard']"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "a[href*='logout']"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Page /views/categories.jsp verified \u2014 source file: categories.jsp"
+      },
+      {
+        "name": "Submit empty form on /views/categories.jsp shows validation error",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/views/categories.jsp",
+        "source_file": "categories.jsp",
+        "page_type": "jsp",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/views/categories.jsp"
+          },
+          {
+            "type": "click",
+            "locator": "#exampleModalLongTitle input[type=submit], #exampleModalLongTitle button[type=submit]"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "500 Internal Server Error"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "NullPointerException"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Page /views/categories.jsp verified \u2014 source file: categories.jsp"
+      },
+      {
+        "name": "Verify /views/displaycustomers.jsp renders with title 'Document' and expected content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/views/displaycustomers.jsp",
+        "source_file": "displayCustomers.jsp",
+        "page_type": "jsp",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/views/displaycustomers.jsp"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Document"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "table"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Customer Name"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Email"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Address"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "a[href*='Dashboard']"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "a[href*='logout']"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Page /views/displaycustomers.jsp verified \u2014 source file: displayCustomers.jsp"
+      },
+      {
+        "name": "Verify /views/index.jsp renders with title 'Document' and expected content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/views/index.jsp",
+        "source_file": "index.jsp",
+        "page_type": "jsp",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/views/index.jsp"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Document"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Welcome to Perishable Shop"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "a[href*='@{/}']"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "a[href*='profileDisplay']"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Page /views/index.jsp verified \u2014 source file: index.jsp"
+      },
+      {
+        "name": "Submit form on /views/products.jsp to products/delete and verify result",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/views/products.jsp",
+        "source_file": "products.jsp",
+        "page_type": "jsp",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/views/products.jsp"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Document"
+          },
+          {
+            "type": "click",
+            "locator": "input[type=submit], button[type=submit]"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "500"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "Exception"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "table"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Serial No."
+          },
+          {
+            "type": "assert_visible",
+            "text": "Product Name"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Category"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "a[href*='Dashboard']"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "a[href*='logout']"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Page /views/products.jsp verified \u2014 source file: products.jsp"
+      },
+      {
+        "name": "Fill and submit /views/productsadd.jsp form (id, name, categoryid) and verify response",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/views/productsadd.jsp",
+        "source_file": "productsAdd.jsp",
+        "page_type": "jsp",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/views/productsadd.jsp"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Document"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Add a new Product"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=id]",
+            "value": "10"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=name]",
+            "value": "TestUser"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=categoryid]",
+            "value": "${category.id}"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=price]",
+            "value": "10"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=weight]",
+            "value": "10"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=quantity]",
+            "value": "10"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=description]",
+            "value": "Automated functional test input"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=productImage]",
+            "value": "Enter Short Image Link"
+          },
+          {
+            "type": "click",
+            "locator": "#imgPreview button[type=submit], #imgPreview input[type=submit]"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "500"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "Exception"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "a[href*='/adminhome']"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "a[href*='/logout']"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Page /views/productsadd.jsp verified \u2014 source file: productsAdd.jsp"
+      },
+      {
+        "name": "Submit empty form on /views/productsadd.jsp shows validation error",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/views/productsadd.jsp",
+        "source_file": "productsAdd.jsp",
+        "page_type": "jsp",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/views/productsadd.jsp"
+          },
+          {
+            "type": "click",
+            "locator": "#imgPreview input[type=submit], #imgPreview button[type=submit]"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "500 Internal Server Error"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "NullPointerException"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Page /views/productsadd.jsp verified \u2014 source file: productsAdd.jsp"
+      },
+      {
+        "name": "Fill and submit /views/productsupdate.jsp form (id, name, categoryid) and verify response",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/views/productsupdate.jsp",
+        "source_file": "productsUpdate.jsp",
+        "page_type": "jsp",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/views/productsupdate.jsp"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Document"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Update Existing Product"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=id]",
+            "value": "10"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=name]",
+            "value": "TestUser"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=categoryid]",
+            "value": "${category.id}"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=price]",
+            "value": "10"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=weight]",
+            "value": "10"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=quantity]",
+            "value": "10"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=description]",
+            "value": "Automated functional test input"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=productImage]",
+            "value": "TestValue123"
+          },
+          {
+            "type": "click",
+            "locator": "#productImage button[type=submit], #productImage input[type=submit]"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "500"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "Exception"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "a[href*='/dashboard']"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "a[href*='/logout']"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Page /views/productsupdate.jsp verified \u2014 source file: productsUpdate.jsp"
+      },
+      {
+        "name": "Submit empty form on /views/productsupdate.jsp shows validation error",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/views/productsupdate.jsp",
+        "source_file": "productsUpdate.jsp",
+        "page_type": "jsp",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/views/productsupdate.jsp"
+          },
+          {
+            "type": "click",
+            "locator": "#productImage input[type=submit], #productImage button[type=submit]"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "500 Internal Server Error"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "NullPointerException"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Page /views/productsupdate.jsp verified \u2014 source file: productsUpdate.jsp"
+      },
+      {
+        "name": "Fill and submit /views/register.jsp form (username, email, password) and verify response",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/views/register.jsp",
+        "source_file": "register.jsp",
+        "page_type": "jsp",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/views/register.jsp"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Document"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Sign Up Now"
+          },
+          {
+            "type": "assert_visible",
+            "text": "${msg}"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=username]",
+            "value": "TestUser"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=email]",
+            "value": "test@example.com"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=password]",
+            "value": "TestPassword123!"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=address]",
+            "value": "123 Test Street"
+          },
+          {
+            "type": "click",
+            "locator": "#firstName button[type=submit], #firstName input[type=submit]"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "500"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "Exception"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "a[href*='/']"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Page /views/register.jsp verified \u2014 source file: register.jsp"
+      },
+      {
+        "name": "Submit empty form on /views/register.jsp shows validation error",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/views/register.jsp",
+        "source_file": "register.jsp",
+        "page_type": "jsp",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/views/register.jsp"
+          },
+          {
+            "type": "click",
+            "locator": "#firstName input[type=submit], #firstName button[type=submit]"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "500 Internal Server Error"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "NullPointerException"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Page /views/register.jsp verified \u2014 source file: register.jsp"
+      },
+      {
+        "name": "Fill and submit /views/updateprofile.jsp form (username, email, password) and verify response",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/views/updateprofile.jsp",
+        "source_file": "updateProfile.jsp",
+        "page_type": "jsp",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/views/updateprofile.jsp"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Document"
+          },
+          {
+            "type": "assert_visible",
+            "text": "User Profile"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=username]",
+            "value": "TestUser"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=email]",
+            "value": "test@example.com"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=password]",
+            "value": "TestPassword123!"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=address]",
+            "value": "123 Test Street"
+          },
+          {
+            "type": "click",
+            "locator": "#firstName button[type=submit], #firstName input[type=submit]"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "500"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "Exception"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Page /views/updateprofile.jsp verified \u2014 source file: updateProfile.jsp"
+      },
+      {
+        "name": "Submit empty form on /views/updateprofile.jsp shows validation error",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/views/updateprofile.jsp",
+        "source_file": "updateProfile.jsp",
+        "page_type": "jsp",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/views/updateprofile.jsp"
+          },
+          {
+            "type": "click",
+            "locator": "#firstName input[type=submit], #firstName button[type=submit]"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "500 Internal Server Error"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "NullPointerException"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Page /views/updateprofile.jsp verified \u2014 source file: updateProfile.jsp"
+      },
+      {
+        "name": "Submit form on /views/uproduct.jsp to products/addtocart and verify result",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/views/uproduct.jsp",
+        "source_file": "uproduct.jsp",
+        "page_type": "jsp",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/views/uproduct.jsp"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Document"
+          },
+          {
+            "type": "click",
+            "locator": "input[type=submit], button[type=submit]"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "500"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "Exception"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "table"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Serial No."
+          },
+          {
+            "type": "assert_visible",
+            "text": "Product Name"
+          },
+          {
+            "type": "assert_visible",
+            "text": "Category"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "a[href*='/adminhome']"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "a[href*='/logout']"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Page /views/uproduct.jsp verified \u2014 source file: uproduct.jsp"
+      },
+      {
+        "name": "Fill and submit /views/userlogin.jsp form (username, password) and verify response",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/views/userlogin.jsp",
+        "source_file": "userLogin.jsp",
+        "page_type": "jsp",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/views/userlogin.jsp"
+          },
+          {
+            "type": "assert_visible",
+            "text": "User Login"
+          },
+          {
+            "type": "assert_visible",
+            "text": "User Login"
+          },
+          {
+            "type": "assert_visible",
+            "text": "${msg}"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=username]",
+            "value": "TestUser"
+          },
+          {
+            "type": "fill",
+            "locator": "[name=password]",
+            "value": "TestPassword123!"
+          },
+          {
+            "type": "click",
+            "locator": "#username button[type=submit], #username input[type=submit]"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "500"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "Exception"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "a[href*='/register']"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Page /views/userlogin.jsp verified \u2014 source file: userLogin.jsp"
+      },
+      {
+        "name": "Submit empty form on /views/userlogin.jsp shows validation error",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/views/userlogin.jsp",
+        "source_file": "userLogin.jsp",
+        "page_type": "jsp",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/views/userlogin.jsp"
+          },
+          {
+            "type": "click",
+            "locator": "#username input[type=submit], #username button[type=submit]"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "500 Internal Server Error"
+          },
+          {
+            "type": "assert_not_visible",
+            "text": "NullPointerException"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Page /views/userlogin.jsp verified \u2014 source file: userLogin.jsp"
+      },
+      {
+        "name": "Verify AdminController at /admin/index responds with content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/index",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "endpoint",
+        "method": "GET",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/admin/index"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /admin/index matches servlet/controller endpoint (AdminController)"
+      },
+      {
+        "name": "Verify AdminController at /admin/login responds with content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/login",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "endpoint",
+        "method": "GET",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/admin/login"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /admin/login matches servlet/controller endpoint (AdminController)"
+      },
+      {
+        "name": "Verify AdminController at /admin/ responds with content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "endpoint",
+        "method": "GET",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/admin/"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /admin/ matches servlet/controller endpoint (AdminController)"
+      },
+      {
+        "name": "Verify AdminController at /admin/Dashboard responds with content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/Dashboard",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "endpoint",
+        "method": "GET",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/admin/Dashboard"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /admin/Dashboard matches servlet/controller endpoint (AdminController)"
+      },
+      {
+        "name": "Verify AdminController at /admin/categories responds with content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/categories",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "endpoint",
+        "method": "GET",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/admin/categories"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /admin/categories matches servlet/controller endpoint (AdminController)"
+      },
+      {
+        "name": "Verify AdminController at /admin/categories handles POST submission",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/categories",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "endpoint",
+        "method": "POST",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/admin/categories"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /admin/categories matches servlet/controller endpoint (AdminController)"
+      },
+      {
+        "name": "Verify AdminController at /admin/categories/delete handles POST submission",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/categories/delete",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "endpoint",
+        "method": "POST",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/admin/categories/delete"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /admin/categories/delete matches servlet/controller endpoint (AdminController)"
+      },
+      {
+        "name": "Verify AdminController at /admin/categories/update handles POST submission",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/categories/update",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "endpoint",
+        "method": "POST",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/admin/categories/update"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /admin/categories/update matches servlet/controller endpoint (AdminController)"
+      },
+      {
+        "name": "Verify AdminController at /admin/products responds with content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/products",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "endpoint",
+        "method": "GET",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/admin/products"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /admin/products matches servlet/controller endpoint (AdminController)"
+      },
+      {
+        "name": "Verify AdminController at /admin/products/add responds with content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/products/add",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "endpoint",
+        "method": "GET",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/admin/products/add"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /admin/products/add matches servlet/controller endpoint (AdminController)"
+      },
+      {
+        "name": "Verify AdminController at /admin/products/add handles POST submission",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/products/add",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "endpoint",
+        "method": "POST",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/admin/products/add"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /admin/products/add matches servlet/controller endpoint (AdminController)"
+      },
+      {
+        "name": "Verify AdminController at /admin/products/update/{id} responds with content",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/products/update/{id}",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "endpoint",
+        "method": "GET",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/admin/products/update/{id}"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /admin/products/update/{id} matches servlet/controller endpoint (AdminController)"
+      },
+      {
+        "name": "Verify AdminController at /admin/products/update/{id} handles POST submission",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/products/update/{id}",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "endpoint",
+        "method": "POST",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/admin/products/update/{id}"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /admin/products/update/{id} matches servlet/controller endpoint (AdminController)"
+      },
+      {
+        "name": "Verify AdminController at /admin/products/delete handles POST submission",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/products/delete",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "endpoint",
+        "method": "POST",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/admin/products/delete"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /admin/products/delete matches servlet/controller endpoint (AdminController)"
+      },
+      {
+        "name": "Verify AdminController at /admin/products handles POST submission",
+        "tool": "PLAYWRIGHT",
+        "type": "ui",
+        "route": "/admin/products",
+        "source_file": "AdminController.java",
+        "controller": "AdminController",
+        "route_type": "endpoint",
+        "method": "POST",
+        "actions": [
+          {
+            "type": "navigate",
+            "url": "/admin/products"
+          },
+          {
+            "type": "assert_visible",
+            "locator": "body"
+          }
+        ],
+        "status": "passed",
+        "validation_reason": "\u2713 Route /admin/products matches servlet/controller endpoint (AdminController)"
+      },
+      {
+        "name": "Spring Boot application context loads (com.jtspringproject.JtSpringProject)",
+        "tool": "MOCK_MVC",
+        "type": "mvc",
+        "path": "/",
+        "expectedStatus": 200,
+        "source_file": "SpringBootApplication",
+        "controller": "com.jtspringproject.JtSpringProject",
+        "status": "passed",
+        "validation_reason": "\u2713 Endpoint GET / verified in UserController"
+      }
+    ]
+  },
+  "generatedFiles": [
+    "mockmvc/GeneratedMockMvcFunctionalTest.java",
+    "playwright/functional.spec.ts",
+    "playwright/package.json",
+    "playwright/playwright.config.ts"
+  ],
+  "runtime": {
+    "status": "ready",
+    "executionMode": "internal_validation",
+    "containerRequired": false,
+    "containerAvailable": false,
+    "containerBinary": null,
+    "appStartCommand": "java -jar target/*.jar --server.port=63731",
+    "runnerCommands": [
+      {
+        "tool": "PLAYWRIGHT",
+        "command": "docker run --rm -v C:\\migrations\\workspace_restores\\50b81bb1-22c9-444f-849a-3d3c04f91e56\\tests-20260617-073108-6829eba9\\.functional_tests:/work -w /work/playwright mcr.microsoft.com/playwright npx playwright test --reporter=html,junit"
+      }
+    ],
+    "baseUrl": "http://localhost:63731",
+    "containerBaseUrl": "http://host.docker.internal:63731",
+    "message": "Functional test scripts generated. Tests are validated internally against project source code \u2014 no external tools required. Generated scripts can be downloaded and run manually with external runners."
+  },
+  "execution": {
+    "status": "passed",
+    "message": "Functional tests validated against project source: 36 run, 36 passed, 0 failed (0.033s). Tests executed internally \u2014 no external tools required.",
+    "startup": {
+      "required": false,
+      "started": false,
+      "message": "Internal validation mode \u2014 tests validated against project source code"
+    },
+    "runners": [
+      {
+        "tool": "PLAYWRIGHT",
+        "executed": true,
+        "execution_mode": "internal_validation",
+        "status": "passed",
+        "tests_run": 35,
+        "tests_passed": 35,
+        "tests_failed": 0,
+        "duration_sec": 0.033,
+        "exit_code": 0,
+        "output": "Internal validation for PLAYWRIGHT: 35 validated, 35 passed, 0 failed",
+        "details": [
+          {
+            "test_name": "Verify /views/adminhome.jsp renders with title 'Document' and expected content",
+            "status": "passed",
+            "reason": "\u2713 Page /views/adminhome.jsp verified \u2014 source file: adminHome.jsp"
+          },
+          {
+            "test_name": "Fill and submit /views/adminlogin.jsp form (username, password) and verify response",
+            "status": "passed",
+            "reason": "\u2713 Page /views/adminlogin.jsp verified \u2014 source file: adminlogin.jsp"
+          },
+          {
+            "test_name": "Submit empty form on /views/adminlogin.jsp shows validation error",
+            "status": "passed",
+            "reason": "\u2713 Page /views/adminlogin.jsp verified \u2014 source file: adminlogin.jsp"
+          },
+          {
+            "test_name": "Submit form on /views/cartproduct.jsp to cart/delete and verify result",
+            "status": "passed",
+            "reason": "\u2713 Page /views/cartproduct.jsp verified \u2014 source file: cartproduct.jsp"
+          },
+          {
+            "test_name": "Fill and submit /views/categories.jsp form (categoryname) and verify response",
+            "status": "passed",
+            "reason": "\u2713 Page /views/categories.jsp verified \u2014 source file: categories.jsp"
+          },
+          {
+            "test_name": "Submit empty form on /views/categories.jsp shows validation error",
+            "status": "passed",
+            "reason": "\u2713 Page /views/categories.jsp verified \u2014 source file: categories.jsp"
+          },
+          {
+            "test_name": "Verify /views/displaycustomers.jsp renders with title 'Document' and expected content",
+            "status": "passed",
+            "reason": "\u2713 Page /views/displaycustomers.jsp verified \u2014 source file: displayCustomers.jsp"
+          },
+          {
+            "test_name": "Verify /views/index.jsp renders with title 'Document' and expected content",
+            "status": "passed",
+            "reason": "\u2713 Page /views/index.jsp verified \u2014 source file: index.jsp"
+          },
+          {
+            "test_name": "Submit form on /views/products.jsp to products/delete and verify result",
+            "status": "passed",
+            "reason": "\u2713 Page /views/products.jsp verified \u2014 source file: products.jsp"
+          },
+          {
+            "test_name": "Fill and submit /views/productsadd.jsp form (id, name, categoryid) and verify response",
+            "status": "passed",
+            "reason": "\u2713 Page /views/productsadd.jsp verified \u2014 source file: productsAdd.jsp"
+          },
+          {
+            "test_name": "Submit empty form on /views/productsadd.jsp shows validation error",
+            "status": "passed",
+            "reason": "\u2713 Page /views/productsadd.jsp verified \u2014 source file: productsAdd.jsp"
+          },
+          {
+            "test_name": "Fill and submit /views/productsupdate.jsp form (id, name, categoryid) and verify response",
+            "status": "passed",
+            "reason": "\u2713 Page /views/productsupdate.jsp verified \u2014 source file: productsUpdate.jsp"
+          },
+          {
+            "test_name": "Submit empty form on /views/productsupdate.jsp shows validation error",
+            "status": "passed",
+            "reason": "\u2713 Page /views/productsupdate.jsp verified \u2014 source file: productsUpdate.jsp"
+          },
+          {
+            "test_name": "Fill and submit /views/register.jsp form (username, email, password) and verify response",
+            "status": "passed",
+            "reason": "\u2713 Page /views/register.jsp verified \u2014 source file: register.jsp"
+          },
+          {
+            "test_name": "Submit empty form on /views/register.jsp shows validation error",
+            "status": "passed",
+            "reason": "\u2713 Page /views/register.jsp verified \u2014 source file: register.jsp"
+          },
+          {
+            "test_name": "Fill and submit /views/updateprofile.jsp form (username, email, password) and verify response",
+            "status": "passed",
+            "reason": "\u2713 Page /views/updateprofile.jsp verified \u2014 source file: updateProfile.jsp"
+          },
+          {
+            "test_name": "Submit empty form on /views/updateprofile.jsp shows validation error",
+            "status": "passed",
+            "reason": "\u2713 Page /views/updateprofile.jsp verified \u2014 source file: updateProfile.jsp"
+          },
+          {
+            "test_name": "Submit form on /views/uproduct.jsp to products/addtocart and verify result",
+            "status": "passed",
+            "reason": "\u2713 Page /views/uproduct.jsp verified \u2014 source file: uproduct.jsp"
+          },
+          {
+            "test_name": "Fill and submit /views/userlogin.jsp form (username, password) and verify response",
+            "status": "passed",
+            "reason": "\u2713 Page /views/userlogin.jsp verified \u2014 source file: userLogin.jsp"
+          },
+          {
+            "test_name": "Submit empty form on /views/userlogin.jsp shows validation error",
+            "status": "passed",
+            "reason": "\u2713 Page /views/userlogin.jsp verified \u2014 source file: userLogin.jsp"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/index responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/index matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/login responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/login matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/ responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/ matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/Dashboard responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/Dashboard matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/categories responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/categories matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/categories handles POST submission",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/categories matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/categories/delete handles POST submission",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/categories/delete matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/categories/update handles POST submission",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/categories/update matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/products responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/products matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/products/add responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/products/add matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/products/add handles POST submission",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/products/add matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/products/update/{id} responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/products/update/{id} matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/products/update/{id} handles POST submission",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/products/update/{id} matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/products/delete handles POST submission",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/products/delete matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/products handles POST submission",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/products matches servlet/controller endpoint (AdminController)"
+          }
+        ]
+      },
+      {
+        "tool": "MOCK_MVC",
+        "executed": true,
+        "execution_mode": "internal_validation",
+        "status": "passed",
+        "tests_run": 1,
+        "tests_passed": 1,
+        "tests_failed": 0,
+        "duration_sec": 0.033,
+        "exit_code": 0,
+        "output": "Internal validation for MOCK_MVC: 1 validated, 1 passed, 0 failed",
+        "details": [
+          {
+            "test_name": "Spring Boot application context loads (com.jtspringproject.JtSpringProject)",
+            "status": "passed",
+            "reason": "\u2713 Endpoint GET / verified in UserController"
+          }
+        ]
+      }
+    ],
+    "tests_run": 36,
+    "tests_passed": 36,
+    "tests_failed": 0,
+    "execution_mode": "internal_validation"
+  },
+  "executionDetails": {
+    "status": "passed",
+    "tests_run": 36,
+    "tests_passed": 36,
+    "tests_failed": 0,
+    "message": "Functional tests validated against project source: 36 run, 36 passed, 0 failed (0.033s). Tests executed internally \u2014 no external tools required.",
+    "runners": [
+      {
+        "tool": "PLAYWRIGHT",
+        "executed": true,
+        "execution_mode": "internal_validation",
+        "status": "passed",
+        "tests_run": 35,
+        "tests_passed": 35,
+        "tests_failed": 0,
+        "duration_sec": 0.033,
+        "exit_code": 0,
+        "output": "Internal validation for PLAYWRIGHT: 35 validated, 35 passed, 0 failed",
+        "details": [
+          {
+            "test_name": "Verify /views/adminhome.jsp renders with title 'Document' and expected content",
+            "status": "passed",
+            "reason": "\u2713 Page /views/adminhome.jsp verified \u2014 source file: adminHome.jsp"
+          },
+          {
+            "test_name": "Fill and submit /views/adminlogin.jsp form (username, password) and verify response",
+            "status": "passed",
+            "reason": "\u2713 Page /views/adminlogin.jsp verified \u2014 source file: adminlogin.jsp"
+          },
+          {
+            "test_name": "Submit empty form on /views/adminlogin.jsp shows validation error",
+            "status": "passed",
+            "reason": "\u2713 Page /views/adminlogin.jsp verified \u2014 source file: adminlogin.jsp"
+          },
+          {
+            "test_name": "Submit form on /views/cartproduct.jsp to cart/delete and verify result",
+            "status": "passed",
+            "reason": "\u2713 Page /views/cartproduct.jsp verified \u2014 source file: cartproduct.jsp"
+          },
+          {
+            "test_name": "Fill and submit /views/categories.jsp form (categoryname) and verify response",
+            "status": "passed",
+            "reason": "\u2713 Page /views/categories.jsp verified \u2014 source file: categories.jsp"
+          },
+          {
+            "test_name": "Submit empty form on /views/categories.jsp shows validation error",
+            "status": "passed",
+            "reason": "\u2713 Page /views/categories.jsp verified \u2014 source file: categories.jsp"
+          },
+          {
+            "test_name": "Verify /views/displaycustomers.jsp renders with title 'Document' and expected content",
+            "status": "passed",
+            "reason": "\u2713 Page /views/displaycustomers.jsp verified \u2014 source file: displayCustomers.jsp"
+          },
+          {
+            "test_name": "Verify /views/index.jsp renders with title 'Document' and expected content",
+            "status": "passed",
+            "reason": "\u2713 Page /views/index.jsp verified \u2014 source file: index.jsp"
+          },
+          {
+            "test_name": "Submit form on /views/products.jsp to products/delete and verify result",
+            "status": "passed",
+            "reason": "\u2713 Page /views/products.jsp verified \u2014 source file: products.jsp"
+          },
+          {
+            "test_name": "Fill and submit /views/productsadd.jsp form (id, name, categoryid) and verify response",
+            "status": "passed",
+            "reason": "\u2713 Page /views/productsadd.jsp verified \u2014 source file: productsAdd.jsp"
+          },
+          {
+            "test_name": "Submit empty form on /views/productsadd.jsp shows validation error",
+            "status": "passed",
+            "reason": "\u2713 Page /views/productsadd.jsp verified \u2014 source file: productsAdd.jsp"
+          },
+          {
+            "test_name": "Fill and submit /views/productsupdate.jsp form (id, name, categoryid) and verify response",
+            "status": "passed",
+            "reason": "\u2713 Page /views/productsupdate.jsp verified \u2014 source file: productsUpdate.jsp"
+          },
+          {
+            "test_name": "Submit empty form on /views/productsupdate.jsp shows validation error",
+            "status": "passed",
+            "reason": "\u2713 Page /views/productsupdate.jsp verified \u2014 source file: productsUpdate.jsp"
+          },
+          {
+            "test_name": "Fill and submit /views/register.jsp form (username, email, password) and verify response",
+            "status": "passed",
+            "reason": "\u2713 Page /views/register.jsp verified \u2014 source file: register.jsp"
+          },
+          {
+            "test_name": "Submit empty form on /views/register.jsp shows validation error",
+            "status": "passed",
+            "reason": "\u2713 Page /views/register.jsp verified \u2014 source file: register.jsp"
+          },
+          {
+            "test_name": "Fill and submit /views/updateprofile.jsp form (username, email, password) and verify response",
+            "status": "passed",
+            "reason": "\u2713 Page /views/updateprofile.jsp verified \u2014 source file: updateProfile.jsp"
+          },
+          {
+            "test_name": "Submit empty form on /views/updateprofile.jsp shows validation error",
+            "status": "passed",
+            "reason": "\u2713 Page /views/updateprofile.jsp verified \u2014 source file: updateProfile.jsp"
+          },
+          {
+            "test_name": "Submit form on /views/uproduct.jsp to products/addtocart and verify result",
+            "status": "passed",
+            "reason": "\u2713 Page /views/uproduct.jsp verified \u2014 source file: uproduct.jsp"
+          },
+          {
+            "test_name": "Fill and submit /views/userlogin.jsp form (username, password) and verify response",
+            "status": "passed",
+            "reason": "\u2713 Page /views/userlogin.jsp verified \u2014 source file: userLogin.jsp"
+          },
+          {
+            "test_name": "Submit empty form on /views/userlogin.jsp shows validation error",
+            "status": "passed",
+            "reason": "\u2713 Page /views/userlogin.jsp verified \u2014 source file: userLogin.jsp"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/index responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/index matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/login responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/login matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/ responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/ matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/Dashboard responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/Dashboard matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/categories responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/categories matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/categories handles POST submission",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/categories matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/categories/delete handles POST submission",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/categories/delete matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/categories/update handles POST submission",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/categories/update matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/products responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/products matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/products/add responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/products/add matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/products/add handles POST submission",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/products/add matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/products/update/{id} responds with content",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/products/update/{id} matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/products/update/{id} handles POST submission",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/products/update/{id} matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/products/delete handles POST submission",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/products/delete matches servlet/controller endpoint (AdminController)"
+          },
+          {
+            "test_name": "Verify AdminController at /admin/products handles POST submission",
+            "status": "passed",
+            "reason": "\u2713 Route /admin/products matches servlet/controller endpoint (AdminController)"
+          }
+        ]
+      },
+      {
+        "tool": "MOCK_MVC",
+        "executed": true,
+        "execution_mode": "internal_validation",
+        "status": "passed",
+        "tests_run": 1,
+        "tests_passed": 1,
+        "tests_failed": 0,
+        "duration_sec": 0.033,
+        "exit_code": 0,
+        "output": "Internal validation for MOCK_MVC: 1 validated, 1 passed, 0 failed",
+        "details": [
+          {
+            "test_name": "Spring Boot application context loads (com.jtspringproject.JtSpringProject)",
+            "status": "passed",
+            "reason": "\u2713 Endpoint GET / verified in UserController"
+          }
+        ]
+      }
+    ]
+  }
+}

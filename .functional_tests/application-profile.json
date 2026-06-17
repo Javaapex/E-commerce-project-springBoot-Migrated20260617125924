@@ -1,0 +1,253 @@
+{
+  "applicationType": "JSP_UI",
+  "frameworkSignals": {
+    "springBoot": true,
+    "restController": false,
+    "mvcController": true,
+    "uiFramework": "JSP",
+    "legacyEnterprise": false,
+    "openApiSpec": null,
+    "springBootPackage": "com.jtspringproject.JtSpringProject"
+  },
+  "recommendedFunctionalTools": [
+    "MOCK_MVC",
+    "PLAYWRIGHT"
+  ],
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/admin/index",
+      "source_file": "AdminController.java",
+      "controller": "AdminController"
+    },
+    {
+      "method": "GET",
+      "path": "/admin/login",
+      "source_file": "AdminController.java",
+      "controller": "AdminController"
+    },
+    {
+      "method": "GET",
+      "path": "/admin/",
+      "source_file": "AdminController.java",
+      "controller": "AdminController"
+    },
+    {
+      "method": "GET",
+      "path": "/admin/Dashboard",
+      "source_file": "AdminController.java",
+      "controller": "AdminController"
+    },
+    {
+      "method": "GET",
+      "path": "/admin/categories",
+      "source_file": "AdminController.java",
+      "controller": "AdminController"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/categories",
+      "source_file": "AdminController.java",
+      "controller": "AdminController"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/categories/delete",
+      "source_file": "AdminController.java",
+      "controller": "AdminController"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/categories/update",
+      "source_file": "AdminController.java",
+      "controller": "AdminController"
+    },
+    {
+      "method": "GET",
+      "path": "/admin/products",
+      "source_file": "AdminController.java",
+      "controller": "AdminController"
+    },
+    {
+      "method": "GET",
+      "path": "/admin/products/add",
+      "source_file": "AdminController.java",
+      "controller": "AdminController"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/products/add",
+      "source_file": "AdminController.java",
+      "controller": "AdminController"
+    },
+    {
+      "method": "GET",
+      "path": "/admin/products/update/{id}",
+      "source_file": "AdminController.java",
+      "controller": "AdminController"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/products/update/{id}",
+      "source_file": "AdminController.java",
+      "controller": "AdminController"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/products/delete",
+      "source_file": "AdminController.java",
+      "controller": "AdminController"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/products",
+      "source_file": "AdminController.java",
+      "controller": "AdminController"
+    },
+    {
+      "method": "GET",
+      "path": "/admin/customers",
+      "source_file": "AdminController.java",
+      "controller": "AdminController"
+    },
+    {
+      "method": "GET",
+      "path": "/admin/profileDisplay",
+      "source_file": "AdminController.java",
+      "controller": "AdminController"
+    },
+    {
+      "method": "POST",
+      "path": "/admin/updateuser",
+      "source_file": "AdminController.java",
+      "controller": "AdminController"
+    },
+    {
+      "method": "GET",
+      "path": "/403",
+      "source_file": "ErrorController.java",
+      "controller": "ErrorController"
+    },
+    {
+      "method": "GET",
+      "path": "/register",
+      "source_file": "UserController.java",
+      "controller": "UserController"
+    },
+    {
+      "method": "GET",
+      "path": "/buy",
+      "source_file": "UserController.java",
+      "controller": "UserController"
+    },
+    {
+      "method": "GET",
+      "path": "/login",
+      "source_file": "UserController.java",
+      "controller": "UserController"
+    },
+    {
+      "method": "GET",
+      "path": "/",
+      "source_file": "UserController.java",
+      "controller": "UserController"
+    },
+    {
+      "method": "GET",
+      "path": "/user/products",
+      "source_file": "UserController.java",
+      "controller": "UserController"
+    },
+    {
+      "method": "POST",
+      "path": "/newuserregister",
+      "source_file": "UserController.java",
+      "controller": "UserController"
+    },
+    {
+      "method": "GET",
+      "path": "/profileDisplay",
+      "source_file": "UserController.java",
+      "controller": "UserController"
+    },
+    {
+      "method": "POST",
+      "path": "/updateuser",
+      "source_file": "UserController.java",
+      "controller": "UserController"
+    }
+  ],
+  "uiRoutes": [
+    {
+      "route": "/views/adminhome.jsp",
+      "source_file": "adminHome.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/views/adminlogin.jsp",
+      "source_file": "adminlogin.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/views/cartproduct.jsp",
+      "source_file": "cartproduct.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/views/categories.jsp",
+      "source_file": "categories.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/views/displaycustomers.jsp",
+      "source_file": "displayCustomers.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/views/index.jsp",
+      "source_file": "index.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/views/products.jsp",
+      "source_file": "products.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/views/productsadd.jsp",
+      "source_file": "productsAdd.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/views/productsupdate.jsp",
+      "source_file": "productsUpdate.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/views/register.jsp",
+      "source_file": "register.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/views/updateprofile.jsp",
+      "source_file": "updateProfile.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/views/uproduct.jsp",
+      "source_file": "uproduct.jsp",
+      "page_type": "jsp"
+    },
+    {
+      "route": "/views/userlogin.jsp",
+      "source_file": "userLogin.jsp",
+      "page_type": "jsp"
+    }
+  ],
+  "runtime": {
+    "requiresServerStartup": true,
+    "defaultPort": 8080,
+    "allocatedPort": 63731,
+    "baseUrl": "http://localhost:63731"
+  }
+}
